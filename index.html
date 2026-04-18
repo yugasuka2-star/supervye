@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang=en>
+<head>
+<meta charset=UTF-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Nexus Elite | vyeontop</title>
+<style>:root{--primary:#a855f7;--primary-glow:rgba(168, 85, 247, 0.3);--bg:#030005;--panel:rgba(15, 10, 20, 0.8);--border:rgba(168, 85, 247, 0.15);--text-main:#f8fafc;--text-dim:#64748b}body{background-color:var(--bg);background-image:radial-gradient(circle at 50% -10%,rgba(168,85,247,.1),transparent 60%);color:var(--text-main);font-family:Inter,system-ui,sans-serif;margin:0;padding:0;min-height:100vh;overflow-x:hidden;user-select:none;-webkit-user-select:none}#intro-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:#030005;z-index:10000;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:1.5s cubic-bezier(.8, 0, .2, 1)}.pulse-ring{width:100px;height:100px;border:2px solid var(--primary);border-radius:50%;position:absolute;animation:ring-pulse 3s infinite ease-out;opacity:0}.pulse-ring:nth-child(2){animation-delay:1s}@keyframes ring-pulse{0%{transform:scale(.5);opacity:0}50%{opacity:.5}100%{transform:scale(2.5);opacity:0}}.enter-btn{background:rgba(168,85,247,.05);border:1px solid var(--primary);color:#fff;padding:20px 60px;font-size:11px;letter-spacing:10px;text-transform:uppercase;cursor:pointer;font-weight:900;position:relative;overflow:hidden;transition:.4s ease;backdrop-filter:blur(5px)}.enter-btn:hover{background:var(--primary);box-shadow:0 0 50px var(--primary-glow);letter-spacing:12px}nav{display:flex;flex-direction:column;align-items:center;padding:30px 20px;background:rgba(3,0,5,.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}.logo{color:var(--primary);font-weight:900;font-size:26px;letter-spacing:12px;margin-bottom:20px}.nav-links{display:flex;gap:25px}nav a{color:var(--text-dim);text-decoration:none;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:2px;cursor:pointer;transition:.3s}nav a.active,nav a:hover{color:var(--primary)}.container{padding:50px 20px;max-width:480px;margin:auto;text-align:center}.hidden{display:none!important}.hero h1{font-size:80px;margin:0;font-weight:900;letter-spacing:-6px}.hero p{color:var(--text-dim);font-size:9px;letter-spacing:8px;text-transform:uppercase;margin-top:10px}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:40px 0}.stat-card{background:var(--panel);border:1px solid var(--border);padding:25px;border-radius:16px;text-align:left}.stat-val{display:block;font-size:28px;font-weight:900;color:#fff}.stat-lab{font-size:9px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px}.service-list{display:flex;flex-direction:column;gap:15px;text-align:left}.service-box{display:flex;align-items:center;background:var(--panel);border:1px solid var(--border);padding:22px;border-radius:16px;text-decoration:none;transition:.4s}.service-box:hover{border-color:var(--primary);transform:translateY(-3px);background:rgba(168,85,247,.05)}.s-icon{width:40px;font-size:20px;color:var(--primary);text-align:center;margin-right:15px}.s-info h3{margin:0;font-size:16px;color:#fff}.s-info p{margin:4px 0 0;font-size:11px;color:var(--text-dim)}.s-status{font-size:9px;font-weight:900;color:var(--primary);margin-left:auto;letter-spacing:1px}.usage-section{margin-top:40px;background:rgba(168,85,247,.03);border-radius:16px;padding:30px;border:1px solid var(--border);text-align:left}.pulse-dot{width:8px;height:8px;background:var(--primary);border-radius:50%;display:inline-block;margin-right:10px;animation:glow 2s infinite}@keyframes glow{0%,100%{box-shadow:0 0 5px var(--primary);opacity:1}50%{box-shadow:0 0 20px var(--primary);opacity:.5}}.usage-item{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.02)}.usage-name{font-size:12px;font-weight:700;color:var(--text-dim)}.usage-count{font-size:14px;font-weight:900;color:#fff}.section-title{color:#fff;font-size:28px;margin-bottom:40px;font-weight:900;letter-spacing:4px}.card-tag{font-size:9px;color:var(--primary);text-transform:uppercase;letter-spacing:5px;margin:50px 0 20px;font-weight:800}.tut-card{background:var(--panel);border:1px solid var(--border);padding:40px 20px;margin-bottom:20px;text-decoration:none;display:block;transition:.4s;border-radius:16px}.tut-card:hover{border-color:var(--primary);transform:translateY(-5px)}.tut-icon{font-size:32px;margin-bottom:15px;display:block}.tut-name{color:#fff;font-weight:900;font-size:18px;display:block}.tut-sub{color:var(--text-dim);font-size:11px;display:block;margin-top:5px}.vyeontop-watermark{position:fixed;bottom:30px;right:30px;font-size:9px;letter-spacing:10px;color:rgba(255,255,255,.02);text-transform:uppercase;pointer-events:none}</style>
+</head>
+<body oncontextmenu=return!1>
+<div id=intro-overlay>
+<div class=pulse-ring></div>
+<div class=pulse-ring></div>
+<div style=text-align:center;z-index:1;margin-bottom:50px>
+<h2 style=letter-spacing:20px;font-weight:900;color:#fff;margin:0>NEXUS</h2>
+<p style=color:var(--primary);font-size:9px;letter-spacing:6px;margin-top:15px>AUTHENTICATING SYSTEM</p>
+</div>
+<button class=enter-btn onclick=startSystem()>Enter</button>
+</div>
+<div class=vyeontop-watermark>vyeontop</div>
+<nav>
+<div class=logo>NEXUS</div>
+<div class=nav-links>
+<a id=nav-dash class=active onclick='openPage("dashboard")'>Home</a>
+<a href=# target=_blank>Bypasser</a>
+<a id=nav-tut onclick='openPage("tutorial")'>Tutorials</a>
+<a id=nav-meth onclick='openPage("methods")'>Methods</a>
+</div>
+</nav>
+<div class=container id=content-wrap>
+<div id=page-dashboard>
+<div class=hero><h1>NEXUS</h1><p>NexusOnTop since // 2020</p></div>
+<div class=stats-grid>
+<div class=stat-card><span class=stat-val>5.1M+</span><span class=stat-lab>Total Clients</span></div>
+<div class=stat-card><span class=stat-val style=color:var(--primary)>67.9M</span><span class=stat-lab>Processed Hits</span></div>
+</div>
+<div class=service-list>
+<a href=https://app.beamers.si/u/Nexusontop class=service-box>
+<div class=s-icon>⚡</div>
+<div class=s-info><h3>SHOCKIFY</h3><p>Elite beaming protocol</p></div>
+<span class=s-status>ONLINE</span>
+</a>
+<a href="https://beaming.cool/?code=MDM3NDYzNTExMzk4NjM2MDg5OQ" class=service-box>
+<div class=s-icon>♾️</div>
+<div class=s-info><h3>IMMORTAL</h3><p>Stealth architecture</p></div>
+<span class=s-status>ONLINE</span>
+</a>
+<a href=https://www.logged.tg/auth/0001 class=service-box>
+<div class=s-icon>🩸</div>
+<div class=s-info><h3>INJURIES</h3><p>Live log extraction</p></div>
+<span class=s-status>ONLINE</span>
+</a>
+</div>
+<div class=usage-section>
+<div style=font-size:9px;color:var(--primary);letter-spacing:4px;text-transform:uppercase;font-weight:900>
+<span class=pulse-dot></span> Live Network Traffic
+</div>
+<div class=usage-item><span class=usage-name>Shockify Flow</span><span class=usage-count>12,402</span></div>
+<div class=usage-item><span class=usage-name>Immortal Nodes</span><span class=usage-count>8,119</span></div>
+<div class=usage-item><span class=usage-name>Injuries Stream</span><span class=usage-count>3,554</span></div>
+</div>
+</div>
+<div id=page-tutorial class=hidden>
+<h2 class=section-title>Video Guides</h2>
+<a href=https://youtu.be/fKksxz2Gdnc class=tut-card>
+<span class=tut-icon>🎥</span><span class=tut-name>WEBHOOK GUIDE</span><span class=tut-sub>Full Setup Tutorial</span>
+</a>
+<div class=card-tag>Guide how to login using cookie 🍪</div>
+<a href=https://streamable.com/dq8b82 class=tut-card><span class=tut-icon>🤖</span><span class=tut-name>ANDROID SETUP</span><span class=tut-sub>Mobile Guide</span></a>
+<a href=https://streamable.com/dq8b82 class=tut-card><span class=tut-icon>🍎</span><span class=tut-name>IOS SETUP</span><span class=tut-sub>iOS Guide</span></a>
+<a href=https://streamable.com/dq8b82 class=tut-card><span class=tut-icon>💻</span><span class=tut-name>PC SETUP</span><span class=tut-sub>Desktop Guide</span></a>
+</div>
+<div id=page-methods class=hidden>
+<h2 class=section-title>Private Methods</h2>
+<a href=https://sharetext.io/03rgzsi0 class=tut-card><span class=tut-name>FOR NEW BEAMERS</span><span class=tut-sub>Premium Tier</span></a>
+<a href=https://sharetext.io/5m3wel8u class=tut-card><span class=tut-name>BLADEBALL</span><span class=tut-sub>Latest Patch</span></a>
+<a href=https://sharetext.io/9jf888yz class=tut-card><span class=tut-name>BLOXFRUIT</span><span class=tut-sub>Rapid Flow</span></a>
+<a href=https://sharetext.io/ojg2i11w class=tut-card><span class=tut-name>GROUP METHOD</span><span class=tut-sub>GROUP METHOD</span></a>
+<a href=https://sharetext.io/szjo0g94 class=tut-card><span class=tut-name>AUTO HAR YT</span><span class=tut-sub>AUTO HARD YT</span></a>
+<a href=# class=tut-card><span class=tut-name>ADOPT ME</span><span class=tut-sub>ADOPT ME</span></a>
+<a href=# class=tut-card><span class=tut-name>MANUALLY</span><span class=tut-sub>MANUALYY</span></a>
+<a href=# class=tut-card><span class=tut-name>STEAL A BRAINROT</span><span class=tut-sub>STEAL A BRAINROT</span></a>
+<a href=# class=tut-card><span class=tut-name>MM2</span><span class=tut-sub>MM2</span></a>
+<a href=# class=tut-card><span class=tut-name>ADOPT ME</span><span class=tut-sub>ADOPT ME</span></a>
+</div>
+</div>
+<script>function startSystem(){const e=document.getElementById("intro-overlay");e.style.opacity="0",e.style.transform="scale(1.2)",setTimeout((()=>{e.style.display="none"}),1500)}function openPage(e){const t={dashboard:"nav-dash",tutorial:"nav-tut",methods:"nav-meth"};["page-dashboard","page-tutorial","page-methods"].forEach((e=>document.getElementById(e).classList.add("hidden"))),Object.values(t).forEach((e=>document.getElementById(e).classList.remove("active"))),document.getElementById("page-"+e).classList.remove("hidden"),document.getElementById(t[e]).classList.add("active"),window.scrollTo(0,0)}document.onkeydown=function(e){if(123==e.keyCode||e.ctrlKey&&e.shiftKey&&(73==e.keyCode||74==e.keyCode||67==e.keyCode)||e.ctrlKey&&85==e.keyCode)return!1},setInterval((function(){!function e(){try{!function e(t){1===(""+t/t).length&&t%20!=0||function(){}.constructor("debugger")(),e(++t)}(0)}catch(t){setTimeout(e,500)}}()}),1e3)</script>
+</body>
+</html>
